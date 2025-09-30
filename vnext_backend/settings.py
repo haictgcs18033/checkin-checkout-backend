@@ -96,7 +96,7 @@ EMAIL_HOST = 'smtp.gmail.com'       # SMTP server
 EMAIL_PORT = 587                    # TLS port (587 for TLS, 465 for SSL)
 EMAIL_USE_TLS = True
 EMAIL_HOST_USER = 'haict.intern@vnext.vn'
-EMAIL_HOST_PASSWORD = 'pqixtcrqszaefpbs'  # Use app password for Gmail
+EMAIL_HOST_PASSWORD = 'pqixtcrqszaefpbs'  # Use app password for Gmail (it will create only once and after that you cant see it)
 DEFAULT_FROM_EMAIL = 'haict.intern@vnext.vn'
 # End email setting
 
